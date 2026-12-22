@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Trayectoria">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1A2B"/><stop offset="1" stop-color="#12304D"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4FC3F7" stop-opacity="0.15"/><stop offset="1" stop-color="#4FC3F7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="200" rx="16" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="16" fill="none" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="180" y="69" width="840" height="2" fill="url(#line)"/>
+  <circle cx="180" cy="70" r="3" fill="#FFFFFF"><animate attributeName="cx" dur="4s" repeatCount="indefinite" values="180;1020"/><animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.1;0.9;1"/></circle>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <circle cx="180.0" cy="70" r="9" fill="#4FC3F7" fill-opacity="0.35"></circle>
+    <circle cx="180.0" cy="70" r="6" fill="#0B1A2B" stroke="#4FC3F7" stroke-width="2.5"/>
+    <text x="180.0" y="40" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#7FB3E0">2022</text>
+    <text x="180.0" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">Ingeniería en Software</text>
+    <text x="180.0" y="136" text-anchor="middle" font-size="13.5" fill="#A9C2DA">Universidad Politécnica de Chiapas</text>
+    <circle cx="460.0" cy="70" r="9" fill="#4FC3F7" fill-opacity="0.35"></circle>
+    <circle cx="460.0" cy="70" r="6" fill="#0B1A2B" stroke="#4FC3F7" stroke-width="2.5"/>
+    <text x="460.0" y="40" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#7FB3E0">2024</text>
+    <text x="460.0" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">Estancias I y II</text>
+    <text x="460.0" y="136" text-anchor="middle" font-size="13.5" fill="#A9C2DA">Frontend en React · ICTI Chiapas</text>
+    <circle cx="740.0" cy="70" r="9" fill="#4FC3F7" fill-opacity="0.35"></circle>
+    <circle cx="740.0" cy="70" r="6" fill="#0B1A2B" stroke="#4FC3F7" stroke-width="2.5"/>
+    <text x="740.0" y="40" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#7FB3E0">ENE 2026</text>
+    <text x="740.0" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">Estadía profesional</text>
+    <text x="740.0" y="136" text-anchor="middle" font-size="13.5" fill="#A9C2DA">Líder de frontend · N3x Security</text>
+    <circle cx="1020.0" cy="70" r="9" fill="#4FC3F7" fill-opacity="0.35"><animate attributeName="r" dur="2s" repeatCount="indefinite" values="9;14;9"/><animate attributeName="fill-opacity" dur="2s" repeatCount="indefinite" values="0.35;0;0.35"/></circle>
+    <circle cx="1020.0" cy="70" r="6" fill="#4FC3F7" stroke="#4FC3F7" stroke-width="2.5"/>
+    <text x="1020.0" y="40" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#7FB3E0">2026</text>
+    <text x="1020.0" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">Desarrollador Frontend</text>
+    <text x="1020.0" y="136" text-anchor="middle" font-size="13.5" fill="#A9C2DA">Frontend principal · N3x Security</text>
+  </g>
+  <text x="600.0" y="176" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6F8BA8">Ingeniero en Software · Título en trámite</text>
+</svg>

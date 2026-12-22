@@ -1,41 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Rubén Darío Hernández — Desarrollador Frontend">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Rubén Darío Hernández — Desarrollador Frontend">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1A2B"/>
+      <stop offset="0" stop-color="#07111D"/>
+      <stop offset="0.6" stop-color="#0E2740"/>
       <stop offset="1" stop-color="#1F4E79"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
     </pattern>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0B1A2B" stop-opacity="1"/>
-      <stop offset="0.55" stop-color="#0B1A2B" stop-opacity="0"/>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BFD9F2"/>
     </linearGradient>
+    <clipPath id="round"><rect width="1200" height="340" rx="18"/></clipPath>
+    <!-- Efecto de escritura: cada frase se revela, se sostiene y se borra -->
+    <clipPath id="t1"><rect x="96" y="188" height="40" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;350;350;0;0" keyTimes="0;0.02;0.12;0.28;0.32;1"/>
+    </rect></clipPath>
+    <clipPath id="t2"><rect x="96" y="188" height="40" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;445;445;0;0" keyTimes="0;0.35;0.47;0.61;0.65;1"/>
+    </rect></clipPath>
+    <clipPath id="t3"><rect x="96" y="188" height="40" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;382;382;0;0" keyTimes="0;0.68;0.80;0.94;0.98;1"/>
+    </rect></clipPath>
   </defs>
 
-  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#fade)"/>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
 
-  <!-- Tarjeta de código -->
-  <g transform="translate(860,56)" font-family="Menlo, Consolas, monospace" font-size="16">
-    <rect width="268" height="188" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <circle cx="24" cy="24" r="5" fill="#FF5F57"/>
-    <circle cx="42" cy="24" r="5" fill="#FEBC2E"/>
-    <circle cx="60" cy="24" r="5" fill="#28C840"/>
-    <text x="24" y="70"><tspan fill="#7FB3E0">const</tspan><tspan fill="#FFFFFF"> dev = {</tspan></text>
-    <text x="44" y="98"><tspan fill="#9FC9EE">rol:</tspan><tspan fill="#F2C38B"> "frontend"</tspan><tspan fill="#FFFFFF">,</tspan></text>
-    <text x="44" y="126"><tspan fill="#9FC9EE">stack:</tspan><tspan fill="#F2C38B"> "react"</tspan><tspan fill="#FFFFFF">,</tspan></text>
-    <text x="44" y="154"><tspan fill="#9FC9EE">desde:</tspan><tspan fill="#F2C38B"> "chiapas"</tspan></text>
-    <text x="24" y="178" fill="#FFFFFF">}</text>
-  </g>
+    <!-- Luces de fondo -->
+    <circle cx="980" cy="60" r="150" fill="#2E86DE" fill-opacity="0.35" filter="url(#blur)">
+      <animate attributeName="cy" dur="14s" repeatCount="indefinite" values="60;120;60"/>
+    </circle>
+    <circle cx="260" cy="330" r="130" fill="#3FA9F5" fill-opacity="0.18" filter="url(#blur)">
+      <animate attributeName="cx" dur="18s" repeatCount="indefinite" values="260;420;260"/>
+    </circle>
 
-  <!-- Texto -->
-  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <rect x="72" y="74" width="44" height="4" rx="2" fill="#7FB3E0"/>
-    <text x="72" y="138" font-size="52" font-weight="700" fill="#FFFFFF">Rubén Darío Hernández</text>
-    <text x="72" y="184" font-size="26" font-weight="500" fill="#BFD9F2">Desarrollador Frontend</text>
-    <text x="72" y="228" font-size="18" fill="#8FB0CF">React · Next.js · TypeScript · Flutter</text>
-    <text x="72" y="258" font-size="15" fill="#6F93B6">Tuxtla Gutiérrez, Chiapas · México</text>
+    <!-- Texto principal -->
+    <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="72" y="88" font-size="15" font-weight="600" letter-spacing="4" fill="#7FB3E0">HOLA, SOY</text>
+      <text x="70" y="150" font-size="50" font-weight="800" fill="url(#name)">Rubén Darío Hernández</text>
+    </g>
+
+    <!-- Línea que se escribe sola -->
+    <g font-family="Menlo, Consolas, 'Courier New', monospace" font-size="26">
+      <text x="72" y="216" fill="#4FC3F7">›</text>
+      <text x="96" y="216" fill="#E6F1FB" clip-path="url(#t1)">Desarrollador Frontend</text>
+      <text x="96" y="216" fill="#E6F1FB" clip-path="url(#t2)">React · Next.js · TypeScript</text>
+      <text x="96" y="216" fill="#E6F1FB" clip-path="url(#t3)">Apps móviles con Flutter</text>
+      <rect x="96" y="194" width="13" height="28" fill="#4FC3F7">
+        <animate attributeName="x" dur="12s" repeatCount="indefinite" values="96;96;444;444;96;96;538;538;96;96;476;476;96;96" keyTimes="0;0.02;0.12;0.28;0.32;0.35;0.47;0.61;0.65;0.68;0.80;0.94;0.98;1"/>
+        <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1"/>
+      </rect>
+    </g>
+
+    <!-- Ubicación y disponibilidad -->
+    <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+      <path d="M79 262c-4.4 0-8 3.4-8 7.7 0 5.8 8 13.3 8 13.3s8-7.5 8-13.3c0-4.3-3.6-7.7-8-7.7zm0 10.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" fill="#7FB3E0"/>
+      <text x="96" y="277" fill="#9FBEDB">Tuxtla Gutiérrez, Chiapas · México</text>
+      <circle cx="384" cy="272" r="5" fill="#3DDC84">
+        <animate attributeName="r" dur="2s" repeatCount="indefinite" values="5;7;5"/>
+        <animate attributeName="fill-opacity" dur="2s" repeatCount="indefinite" values="1;0.5;1"/>
+      </circle>
+      <text x="398" y="277" fill="#9FBEDB">Disponible para nuevas oportunidades</text>
+    </g>
+
+    <!-- Editor de código -->
+    <g transform="translate(756,52)">
+      <rect width="388" height="236" rx="14" fill="#0A1624" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <rect width="388" height="38" rx="14" fill="#FFFFFF" fill-opacity="0.04"/>
+      <circle cx="22" cy="19" r="5.5" fill="#FF5F57"/>
+      <circle cx="41" cy="19" r="5.5" fill="#FEBC2E"/>
+      <circle cx="60" cy="19" r="5.5" fill="#28C840"/>
+      <text x="194" y="24" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6F8BA8">ruben.ts</text>
+      <g font-family="Menlo, Consolas, 'Courier New', monospace" font-size="14">
+        <g fill="#3D5873" text-anchor="end">
+          <text x="34" y="70">1</text><text x="34" y="94">2</text><text x="34" y="118">3</text>
+          <text x="34" y="142">4</text><text x="34" y="166">5</text><text x="34" y="190">6</text><text x="34" y="214">7</text>
+        </g>
+        <text x="50" y="70"><tspan fill="#C792EA">export const</tspan><tspan fill="#82AAFF"> ruben</tspan><tspan fill="#E6F1FB"> = {</tspan></text>
+        <text x="70" y="94"><tspan fill="#7FDBCA">rol</tspan><tspan fill="#E6F1FB">: </tspan><tspan fill="#ECC48D">"Frontend"</tspan><tspan fill="#E6F1FB">,</tspan></text>
+        <text x="70" y="118"><tspan fill="#7FDBCA">stack</tspan><tspan fill="#E6F1FB">: [</tspan><tspan fill="#ECC48D">"React"</tspan><tspan fill="#E6F1FB">, </tspan><tspan fill="#ECC48D">"Next.js"</tspan><tspan fill="#E6F1FB">],</tspan></text>
+        <text x="70" y="142"><tspan fill="#7FDBCA">movil</tspan><tspan fill="#E6F1FB">: </tspan><tspan fill="#ECC48D">"Flutter"</tspan><tspan fill="#E6F1FB">,</tspan></text>
+        <text x="70" y="166"><tspan fill="#7FDBCA">enfoque</tspan><tspan fill="#E6F1FB">: </tspan><tspan fill="#ECC48D">"UI accesible"</tspan><tspan fill="#E6F1FB">,</tspan></text>
+        <text x="70" y="190"><tspan fill="#7FDBCA">disponible</tspan><tspan fill="#E6F1FB">: </tspan><tspan fill="#FF5874">true</tspan><tspan fill="#E6F1FB">,</tspan></text>
+        <text x="50" y="214" fill="#E6F1FB">};</text>
+      </g>
+    </g>
   </g>
 </svg>
